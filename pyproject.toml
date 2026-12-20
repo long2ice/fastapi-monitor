@@ -3,7 +3,7 @@ name = "fastapi-monitor"
 version = "0.1.0"
 description = "A dashboard for automatic monitoring of fastapi."
 authors = ["long2ice <long2ice@gmail.com>"]
-license = "Apache-2.0"
+license = "LicenseRef-MITNC-1.0"
 
 [tool.poetry.dependencies]
 python = "^3.7"
